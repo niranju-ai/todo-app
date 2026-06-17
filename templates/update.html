@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form method="POST">
+        {% csrf_token %}
+        <label for="Name">Name:</label><br>
+        <input type="text" name="task-name" id="Name" value="{{ a.taskname }}"><br>
+        <label for="date">Date:</label><br>
+        <input type="date" id="date" name="task-date" value="{{ a.taskdate }}">
+        <button type="submit">update</button>
+    </form>
+</body>
+</html>
